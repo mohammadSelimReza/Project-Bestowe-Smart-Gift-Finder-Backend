@@ -1,0 +1,48 @@
+PRIORITY_APP = [
+    'jazzmin',
+    "drf_yasg",
+    'django_admin_env_notice',
+]
+
+DJANGO_BUILT_IN_APP = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    "whitenoise.runserver_nostatic",
+    'django.contrib.staticfiles',
+
+]
+
+
+LOCAL_APP = [  # noqa: F405
+    'hijack',
+    "corsheaders",
+    'adminsortable2',
+    'rest_framework',
+    'rest_framework_simplejwt',
+    'silk',
+    'debug_toolbar',
+    'django_extensions',
+    # "django_prose_editor",
+    
+]
+
+PRODUCTION_APP = [  # noqa: F405
+    "corsheaders",
+    'rest_framework',
+    'rest_framework_simplejwt',
+    # "django_prose_editor",
+]
+
+CUSTOM_APP = [
+    "coreapi",
+    "app.accounts",
+    "app.dashboard",
+    "app.recommendation",
+    "app.giftpot",
+    "app.chat",
+    "app.subscribtion",
+]
+
